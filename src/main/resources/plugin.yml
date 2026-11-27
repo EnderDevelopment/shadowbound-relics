@@ -1,0 +1,16 @@
+name: EnderDevelopmentPlugin
+version: 1.0.0
+main: com.enderdevelopment.plugin.Main
+author: EnderDevelopment
+description: A plugin with custom items
+api-version: "1.21"
+commands:
+  givehiddenpotential:
+    description: Gives the Hidden Potential item
+    usage: /givehiddenpotential
+  givedecay:
+    description: Gives The Decay sword
+    usage: /givedecay
+  givemace:
+    description: Gives the Netherite-sickle-looking mace
+    usage: /givemace
